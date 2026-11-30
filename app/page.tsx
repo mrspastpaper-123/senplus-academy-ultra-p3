@@ -84,7 +84,9 @@ const subjects = [
 type SubjectView = typeof subjects[number]["view"];
 type GeneralStudiesView = ReturnType<typeof p3GeneralStudiesSubject>;
 
-const enabledMathsUnits = new Set(["3N1", "3N2", "3N3", "3N4", "3N5", "3M1", "3M2", "3M3", "3M4", "3M5", "3S1", "3S2", "3D1"]);
+const enabledMathsUnits = new Set(["3N1", "3N2", "3N3", "3N4", "3N5", "3M1", "3M2", "3M3", "3M4", "3M5", "3S1", "3S2", "3D1",
+  "P3M01", "P3M02", "P3M03", "P3M04", "P3M05", "P3M06", "P3M07", "P3M08", "P3M09", "P3M10", "P3M11", "P3M12", "P3M13", "P3M14", "P3M15", "P3M16", "P3M17", "P3M18", "P3M19", "P3M20", "P3M21", "P3M22", "P3M23", "P3M24", "P3M25", "P3M26", "P3M27", "P3M28",
+]);
 
 type Profile = { id: string; display_name: string | null; role: string; grade: string | null; login_allowed: boolean; approved_at?: string | null };
 type MathsUnit = { id: number; domain_id: number; code: string; title_zh: string; title_en: string | null; difficulty: number; curriculum_domains: { title_zh: string; code: string } | null };
